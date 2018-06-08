@@ -7,6 +7,8 @@ Boom (Bootcamp Overall Objectives Management) <br>
 Dashboard <br>
 <br>
 
+**Staging branch** is currently canonical and should be used to branch from
+
 To get started locally with mock data after cloning the repo: <br>
 **`npm install`** <br>
 **`npm start`**
