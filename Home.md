@@ -8,7 +8,7 @@
 * Dashboard
 
 ## Branches
-**Staging branch** is currently canonical and should be used to branch from
+**Dev branch** is currently canonical and should be used to branch from
 
 ## Running Locally
 To get started locally with mock data after cloning the repo: <br>
