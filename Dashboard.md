@@ -1,8 +1,6 @@
-# Trainer Dashboard
+# Trainer Dashboard Component
 
-Upon login, the **Dashboard** is the page that users will land on.
-
-## Dashboard Component
+## Upon logging in, this is the landing page.
 
 ### Information Provided:
 
