@@ -6,3 +6,5 @@ To run Jasmine, all we need to do is enter our project folder within Angular and
 
 * **ngtest**
 
+Jasmine will then run all tests within every spec.ts files existing within your project
+
