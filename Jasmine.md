@@ -4,5 +4,5 @@
 # How to Run Jasmine
 To run Jasmine, all we need to do is enter our project folder within Angular and type:
 
-* ngtest
+* **ngtest**
 
