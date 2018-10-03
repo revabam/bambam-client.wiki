@@ -1,4 +1,4 @@
-##  The Login Component is the starting point, where the user can 
+##  The Login Component is the starting point, where the user can: 
 * register for an account
 * log in
 * reset their password 
@@ -8,6 +8,6 @@ Cognito lets you add user sign up, sign in, and access control to your web and m
 
 [Learn more about Amazon Cognito Identity SDK for JavaScript](https://github.com/aws-amplify/amplify-js/tree/master/packages/amazon-cognito-identity-js)
 
-**The Cognito Service Component is where we handle all communicatin with Cognito **
+**The Cognito Service Component is where we handle all communication with Cognito **
 
 
