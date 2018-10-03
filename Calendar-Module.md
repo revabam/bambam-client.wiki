@@ -5,7 +5,7 @@ CalendarEvent class is what actually gets persisted to the database.
 **I know it's confusing but it's what we have!**
 
 ### There are 3 modals associated with it,
-1. Displays details of the event and pushes future events back or forth a day.
+1. Displays details of the event and lets you push future events back or forth a day.
 2. Pops up to confirm the day on which the user is dropping the curriculum.
 3. Pops up if you already have a custom event of the same name, and asks you if you want to override it.
 
