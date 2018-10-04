@@ -1,5 +1,7 @@
 # BOOM component
-
+Gets all batch, event, and curriculum data to track the progress of all batches.
+Progress is tracked using the statusId of all events and matching the suptopicId
+in events with the subtopicId in the curricular subtopics.
 ## Information Provided:
     * Overall progress
     * Batch weekly progress
