@@ -1,7 +1,8 @@
 # BOOM component
 Gets all batch, event, and curriculum data to track the progress of all batches.
 Progress is tracked using the statusId of all events and matching the suptopicId
-in events with the subtopicId in the curricular subtopics.
+in events with the subtopicId in the curricular subtopics. There is functionality
+to get data from the H2 database but at the time BOOM uses hard coded data.
 ## Information Provided:
     * Overall progress
     * Batch weekly progress
