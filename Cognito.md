@@ -2,7 +2,7 @@
 
 The Cognito web service lets us add user registration and sign-in to the BAM Force web application. In prior iterations, there was a user microservice with its own database, but now we are fully utilizing Cognito to abstract us from the process of handling the user in regards to authentication and registration. 
 
-# Methods in Cogntio Service
+# Methods in Cognito Service
 
 1. `registerUser(email: string, password: string, firstName: string, lastName: string): BehaviorSubject<object>`
      - This method will register the user to the cognito user pool with attributes firstname, lastname, email, and password.
