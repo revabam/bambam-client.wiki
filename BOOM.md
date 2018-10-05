@@ -12,7 +12,8 @@ to get data from the H2 database but at the time BOOM uses hard coded data.
     * Green (completed)
     * Yellow (missed)
     * Red (canceled)
-    * Blue (planned, not shown in charts)
+    * Blue (planned, not shown in charts but maybe in a future iteration)
+
 
 ## Pie and Bar charts
 In the Pie chart card, imputing a number between 0 and 100 will update the pie chart to show how
