@@ -12,12 +12,12 @@ The Cognito web service lets us add user registration and sign-in to the BAM For
        the application as a unique identifier for the user.
 
 3. `resetPassword(email: string)`
-       - This method takes in the user's email and find them in the cognito user pool. It then invokes the 
+      - This method takes in the user's email and find them in the cognito user pool. It then invokes the 
          cognitoUser.forgotPassword method, which will send the user an email with a verification, so they can change their 
          password.
 
 4. `signIn(email: string, password: string): BehaviorSubject<object>`
-       - This method will take in the email and password to find the user in the userpool. OnSucces -> it will navigate to 
+      - This method will take in the email and password to find the user in the userpool. OnSucces -> it will navigate to 
          the Dashboard component, OnFail -> it will show a message saying "invalid credentials"
 
 # Resources
