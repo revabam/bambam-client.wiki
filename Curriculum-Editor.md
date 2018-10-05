@@ -26,3 +26,26 @@ The curriculum editor is used to customize/create a curriculum
 * **topic service**
 
 # Methods
+1. `getAllCurriculums()`
+
+2. `copyCurriculum(curriculum: Curriculum)`
+
+3. `highestVersion(name: string)`
+
+4. `getUniqueNames()`
+
+5. `getCurriculumsByName(name: string)`
+
+6. `toggleBackground()`
+
+7. `selectCurriculum(curriculum: Curriculum)`
+
+8. `getAllCurriculumData(curriculum: Curriculum)`
+
+9. `createNewCurriculumDialog()`
+
+10. `openDialog()`
+
+11. `deactivateCurriculum(curriculum: Curriculum)`
+
+12. `reactivateCurriculum(curriculum: Curriculum)`
