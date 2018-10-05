@@ -25,4 +25,4 @@ By default, the day view goes from 0800 to 1800 local time, if there is an event
 Currently, the only action available on the calendar event is changing status, but delete could be added.
 
 ## Resources
-**Documenation**: https://mattlewis92.github.io/angular-calendar/#/kitchen-sink
+**Documentation**: https://mattlewis92.github.io/angular-calendar/#/kitchen-sink
