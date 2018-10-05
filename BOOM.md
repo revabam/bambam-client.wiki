@@ -21,5 +21,5 @@ many batches have met that percentile and how many have not.
 In the bar chart card, The drop-down menu is populated with the names of all batches. Selecting a
 batch will display that batch's progress.
 
-# Resources
+## Resources
 **Documentation**: https://valor-software.com/ng2-charts/
