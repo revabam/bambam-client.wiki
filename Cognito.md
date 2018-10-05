@@ -21,5 +21,5 @@ The Cognito web service lets us add user registration and sign-in to the BAM For
          the Dashboard component, OnFail -> it will show a message saying "invalid credentials"
 
 # Resources
-Documentation: https://aws.amazon.com/cognito/getting-started/
+**Documentation**: https://aws.amazon.com/cognito/getting-started/
 
