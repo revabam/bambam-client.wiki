@@ -23,3 +23,5 @@ If an event is meant to start between noon and 1 pm, they will start an hour lat
 By default, the day view goes from 0800 to 1800 local time, if there is an event later or earlier in the day start of the day changes to that time.
 
 Currently, the only action available on the calendar event is changing status, but delete could be added.
+
+## Documentation : https://mattlewis92.github.io/angular-calendar/#/kitchen-sink
